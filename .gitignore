@@ -1,0 +1,6 @@
+.env
+/imagine
+dist/
+*.png
+*.jpg
+*.webp
